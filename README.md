@@ -1,6 +1,6 @@
 ## Cross-platform Desktop and GUI development
 
-
+### 主流嘅桌面端 Framework
 | **分類** | **Framework / Toolkit** | **語言／前端搭配** | **支援平台** | **打包／渲染機制** | **定位與常見用途** |
 | --- | --- | --- | --- | --- | --- |
 | **Web 包裝／混合** | **Electron** | JS/TS + HTML/CSS（React/Vue/Svelte） | Win, macOS, Linux | 內嵌 Chromium + Node.js | 生態最成熟、外掛多、開發快；體積與記憶體開銷較大 |
@@ -23,3 +23,17 @@
 | **Apple 生態** | **SwiftUI / AppKit** | Swift | macOS（可搭 iPadOS/iOS） | Metal / Core Animation | 最佳電池、動畫與系統質感，但只限 Apple 平台 |
 | **即時模式／GPU 工具** | **Dear ImGui** | C++（另有 Dear PyGui 等綁定） | Win, macOS, Linux | GPU Immediate-mode 繪製 | 遊戲編輯器、Profiler、除錯面板、音訊／硬體控制臺 |
 | **Python 腳本／原型** | **Tkinter / CustomTkinter / Toga** | Python | Win, macOS, Linux | 系統 Tk 或原生橋接（BeeWare） | 內部腳本、教學作業、快速 PoC；大型商業產品較少用 |
+
+### Python 常用嘅 Desktop Framework
+以下用一表整理 Python 常用嘅 Desktop Framework 同埋完整 Tech Stack：
+
+| 類型／定位 | Framework / Toolkit | 渲染／UI 機制 | 支援平台 | 特點與取捨 |
+| --- | --- | --- | --- | --- |
+| **工業級／完整 GUI** | **PySide6** / **PyQt6** | Qt 6 綁定（Widgets + QML） | Win, macOS, Linux | 功能最齊、圖表／多視窗／MVC 最成熟；**PySide6** 係官方 LGPL 較友善，**PyQt6** 需留意 GPL／商業授權 |
+| **現代輕量美化** | **CustomTkinter** | 基於 Tkinter 自繪現代元件 | Win, macOS, Linux | 上手極快、暗色模式靚，適合小工具；複雜排版與效能有限 |
+| **標準庫零依賴** | **Tkinter** | 系統內建 Tk | Win, macOS, Linux | 唔使裝第三方庫、教學／腳本最方便；原生外觀較舊 |
+| **原生跨平台（新世代）** | **Toga**（BeeWare） | 橋接各平台原生控制項 | Win, macOS, Linux（+ iOS/Android） | 追求原生外觀與多端；生態同成熟度仍不及 Qt |
+| **Web UI 混合** | **pywebview** / **Eel** / **NiceGUI** | 系統 WebView 或本機 Web 服務包裝 | Win, macOS, Linux | 用 HTML/CSS/JS 寫介面、Python 處理邏輯；**pywebview** 較貼近桌面視窗，**NiceGUI** 偏 Dashboard／儀表板 |
+| **節點／數據／AI 介面** | **Dear PyGui** | GPU 即時模式（基於 Dear ImGui） | Win, macOS, Linux | 繪圖與控制面板幀率高，適合監控、工具、原型；唔係傳統文件型 App |
+| **老牌原生包裝** | **wxPython** | wxWidgets 綁定 | Win, macOS, Linux | 傳統桌面控制項完整，但近年社群活躍度較低 |
+
