@@ -4,6 +4,7 @@
 
 佢嘅核心定位係「畫面同邏輯分離」：你唔使靠人手寫幾百行排版座標去估掣放喺邊，畫完介面之後再喺 C++、PySide6 或 PyQt 駁入業務邏輯。
 
+Qt python 用pyside6 designer tool
 
 ## 核心功能與介面分區
 
@@ -24,7 +25,8 @@
 2. **預先編譯成 Python 檔（例如 `uic`）**
 將 `.ui` 轉做 `ui_*.py`，再由自己嘅 `MainWindow` 類別繼承或組合；方便 IDE 做 autocomplete 同型別檢查。
 
-
+## ref
+https://doc.qt.io/qtforpython-6/tools/pyside-designer.html
 
 ## 優點同邊界
 
