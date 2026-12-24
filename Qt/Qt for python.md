@@ -19,4 +19,5 @@ https://doc.qt.io/qtforpython-6/gettingstarted.html
 
 ### ref
 https://www.qt.io/academy/course-catalog?q=python#getting-started-with-qt-for-python \
-https://doc.qt.io/qt-6/gettingstarted.html
+https://doc.qt.io/qt-6/gettingstarted.html \
+https://www.pythonguis.com/tutorials/pyside6-first-steps-qt-designer/
