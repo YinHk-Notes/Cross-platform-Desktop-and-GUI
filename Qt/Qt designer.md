@@ -44,5 +44,6 @@ Qt python 用pyside6 designer tool
 ## ref
 https://doc.qt.io/qtforpython-6/tools/pyside-designer.html \
 https://doc.qt.io/qt-6/qtdesigner-manual.html \
-https://ithelp.ithome.com.tw/m/articles/10289916
+https://ithelp.ithome.com.tw/m/articles/10289916 \
+https://realpython.com/qt-designer-python/
 
