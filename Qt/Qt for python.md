@@ -9,6 +9,8 @@
 - Python GUIs（PySide6 指南）：適合由淺入深睇 Signals/Slots、Layouts、Model/View、多執行緒同打包，比純 API 字典易消化。
 - pytest-qt 文件：如果你想日後幫編輯器寫 UI／signal 測試，可以參考佢嘅 fixture 用法。
 
+https://doc.qt.io/qtforpython-6/gettingstarted.html
+
 #### 查文件時最慳時間嘅做法
 
 - 先分模組再搜 class：視窗同 Dock 搵 QtWidgets，事件／DPI／影像搵 QtGui，訊號同計時器搵 QtCore。
