@@ -18,4 +18,5 @@ https://doc.qt.io/qtforpython-6/gettingstarted.html
 - 直接用 PyCharm 睇 docstring：綁好 interpreter 後喺編輯器按 Ctrl+Q（或 hover）查常用方法，通常快過開瀏覽器逐頁搵。
 
 ### ref
-https://www.qt.io/academy/course-catalog?q=python#getting-started-with-qt-for-python
+https://www.qt.io/academy/course-catalog?q=python#getting-started-with-qt-for-python \
+https://doc.qt.io/qt-6/gettingstarted.html
