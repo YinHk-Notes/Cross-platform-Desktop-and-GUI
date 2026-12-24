@@ -25,8 +25,6 @@ Qt python 用pyside6 designer tool
 2. **預先編譯成 Python 檔（例如 `uic`）**
 將 `.ui` 轉做 `ui_*.py`，再由自己嘅 `MainWindow` 類別繼承或組合；方便 IDE 做 autocomplete 同型別檢查。
 
-## ref
-https://doc.qt.io/qtforpython-6/tools/pyside-designer.html
 
 ## 優點同邊界
 
@@ -41,3 +39,9 @@ https://doc.qt.io/qtforpython-6/tools/pyside-designer.html
 * **唔用 Layout 就放掣**：視窗一拉大就會走位或重疊；通常要先排好 Layout 再調 Spacer／Size Policy。
 * **直接改編譯出嚟嘅 `ui_*.py`**：下次重新產生會被覆蓋，正確做法係寫獨立 controller／wrapper 去包住佢。
 * **Qt Designer 唔係完整 IDE**：佢管唔到 Git、除錯、打包或完整專案建置，通常會配合 Qt Creator、PyCharm 或 VS Code 一齊用。
+
+
+## ref
+https://doc.qt.io/qtforpython-6/tools/pyside-designer.html \
+https://doc.qt.io/qt-6/qtdesigner-manual.html
+
